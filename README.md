@@ -96,3 +96,9 @@ Whether you're passionate about technology, a fellow game development enthusiast
 ![](https://komarev.com/ghpvc/?username=huiishan99&color=brightgreen)
 
 </div>
+
+<h2 align="center">Feel free to reach out using the links below. Thanks for visiting!</h2>
+<p align="center">
+  <a href="https://www.linkedin.com/in/peyton-bechard/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.instagram.com/peytonbechard/"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white"/></a>
+</p
