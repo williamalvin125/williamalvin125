@@ -79,6 +79,7 @@ Whether you're passionate about technology, a fellow mathematics enthusiast, or 
 <p align="center">
   <a href="https://www.linkedin.com/in/william-alvin-lidjaja/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://www.instagram.com/williamalvin125/"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="mailto:williamalvin125@gmail.com"><img src="https://img.shields.io/badge/email-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 <p align="center">
