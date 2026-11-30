@@ -12,24 +12,19 @@
 
 
 ## 🌍 About Me
-I'm originally from the vibrant city of Sandakan, Sabah in Malaysia—home to the enchanting Rafflesia flowers, intriguing proboscis monkeys, and majestic orangutans. Now, I'm immersing myself in the world of Computer Science as a Master's student at University of Aizu in Japan.
+I am a Mathematics Undergraduate Student at Institut Teknologi Sepuluh Nopember (ITS), with a GPA of 3.67 / 4.00, majoring in Machine Learning and Data Science with a minor in Programming and Visual Computation. I work with Python, SQL and Excel to process data, find useful insights and present them through clear dashboards. I am interested in applied computational mathematics and Machine Learning models. I value cooperation, discipline, honesty and responsibility, and I aspire to collaborate on innovative and impactful solutions.
 
 ## 🎓 Education
-- **Bachelor's Degree in Engineering, Major in E-Commerce**  
-  Northwestern Polytechnical University, China
-- **Japanese Language Studies**  
-  1.5 years at a Language School in Tokyo, Japan
-- **Master's student in Computer Science**  
-  University of Aizu, Japan
+- **Bachelor's Degree in Mathematics**  
+  Institute Technology of Sepuluh Nopember, Surabaya, Indonesia
+- **Senior High School Student in Science and Mathematics**  
+  Untung Suropati School, Sidoarjo, Indonesia
 
 ## 💻 Tech Interests
 I have a deep passion for **game development**. Living in Japan, the heartland of companies like Nintendo, Sony, and Capcom, fuels my inspiration every day. I'm dedicated to mastering the art and science of creating engaging, immersive gaming experiences.
 
-## 🎮 Why Game Development?
-The creativity and technology behind games fascinate me. From storyline crafting to character development and programming, each aspect of game development provides a canvas to innovate and entertain.
-
 ## 🤝 Let's Collaborate
-Whether you're passionate about technology, a fellow game development enthusiast, or simply interested in learning more about my journey, I'm eager to connect and collaborate. Let's create something amazing together!
+Whether you're passionate about technology, a fellow mathematics enthusiast, or simply interested in learning more about my journey, I'm eager to connect and collaborate. Let's create something amazing together!
 
 </div>
 
@@ -40,13 +35,13 @@ Whether you're passionate about technology, a fellow game development enthusiast
   <img height=200 src="https://github-readme-stats.vercel.app/api?username=williamalvin125&show_icons=true&theme=gotham#gh-dark-mode-only" />
 </a>
 <a href="https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only">
-  <img height=200 src="https://github-readme-stats.vercel.app/api/top-langs/?username=huiishan99&layout=compact&langs_count=8&hide=jupyter%20notebook&card_width=330&theme=gotham#gh-dark-mode-only" />
+  <img height=200 src="https://github-readme-stats.vercel.app/api/top-langs/?username=williamalvin125&layout=compact&langs_count=8&hide=jupyter%20notebook&card_width=330&theme=gotham#gh-dark-mode-only" />
 </a>
 <a href="https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only">
   <img height=200 src="https://github-readme-stats.vercel.app/api?username=williamalvin125&show_icons=true&theme=catppuccin_latte#gh-light-mode-only" />
 </a>
 <a href="https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only">
-  <img height=200 src="https://github-readme-stats.vercel.app/api/top-langs/?username=huiishan99&layout=compact&langs_count=8&hide=jupyter%20notebook&card_width=330&theme=catppuccin_latte#gh-light-mode-only" />
+  <img height=200 src="https://github-readme-stats.vercel.app/api/top-langs/?username=williamalvin125&layout=compact&langs_count=8&hide=jupyter%20notebook&card_width=330&theme=catppuccin_latte#gh-light-mode-only" />
 </a>
 
 <img src="https://user-images.githubusercontent.com/74038190/212750680-266fa8aa-39f1-4e8b-8873-7181dbaf3d7c.gif" width="280">
@@ -54,7 +49,6 @@ Whether you're passionate about technology, a fellow game development enthusiast
 <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="500">
 
 ## Technologies currently using
-
 
 <div>
   <img  alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
