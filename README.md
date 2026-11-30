@@ -1,5 +1,4 @@
 <div align="center">
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Jersey+15&size=30&pause=1000&color=42C3B4&background=9D56FF00&center=true&vCenter=true&repeat=false&random=false&width=435&lines=Hello!+Welcome+to+my+GitHub+page.)](https://git.io/typing-svg)  
 <div align="left">
     
@@ -94,5 +93,5 @@ Whether you're passionate about technology, a fellow mathematics enthusiast, or 
   <a href="https://www.instagram.com/williamalvin125/"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p
 
-
-![](https://komarev.com/ghpvc/?username=williamalvin125&color=brightgreen)
+<div align="center">
+    ![](https://komarev.com/ghpvc/?username=williamalvin125&color=brightgreen)
