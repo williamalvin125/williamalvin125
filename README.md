@@ -94,4 +94,5 @@ Whether you're passionate about technology, a fellow mathematics enthusiast, or 
   <a href="https://www.instagram.com/williamalvin125/"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p
 
-<img src="https://komarev.com/ghpvc/?username=williamalvin125">
+
+![](https://komarev.com/ghpvc/?username=williamalvin125&color=brightgreen)
