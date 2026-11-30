@@ -2,6 +2,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Jersey+15&size=30&pause=1000&color=42C3B4&background=9D56FF00&center=true&vCenter=true&repeat=false&random=false&width=435&lines=Hello!+Welcome+to+my+GitHub+page.)](https://git.io/typing-svg)  
 
+![](https://komarev.com/ghpvc/?username=williamalvin125&color=brightgreen)
+
+
 <div align="left">
 
 <picture>
@@ -85,10 +88,8 @@ Whether you're passionate about technology, a fellow mathematics enthusiast, or 
   <img  alt="canva" src="https://img.shields.io/badge/Canva-%2300C4CC.svg?&style=for-the-badge&logo=Canva&logoColor=white"/>
 
  </div>
+
  
-
-![](https://komarev.com/ghpvc/?username=huiishan99&color=brightgreen)
-
 </div>
 
 <h2 align="center">Feel free to reach out using the links below. Thanks for visiting!</h2>
