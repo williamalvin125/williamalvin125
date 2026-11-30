@@ -96,4 +96,5 @@ Whether you're passionate about technology, a fellow mathematics enthusiast, or 
 </p
 
 <div align="center">
-    ![](https://komarev.com/ghpvc/?username=williamalvin125&color=brightgreen)
+    
+![](https://komarev.com/ghpvc/?username=williamalvin125&color=brightgreen)
