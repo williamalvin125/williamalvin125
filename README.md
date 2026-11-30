@@ -21,7 +21,7 @@ I am a Mathematics Undergraduate Student at Institut Teknologi Sepuluh Nopember 
   Untung Suropati School, Sidoarjo, Indonesia
 
 ## 💻 Tech Interests
-I have a deep passion for **game development**. Living in Japan, the heartland of companies like Nintendo, Sony, and Capcom, fuels my inspiration every day. I'm dedicated to mastering the art and science of creating engaging, immersive gaming experiences.
+I have a deep passion for **data science**. Living in Indonesia.
 
 ## 🤝 Let's Collaborate
 Whether you're passionate about technology, a fellow mathematics enthusiast, or simply interested in learning more about my journey, I'm eager to connect and collaborate. Let's create something amazing together!
@@ -29,7 +29,7 @@ Whether you're passionate about technology, a fellow mathematics enthusiast, or 
 </div>
 
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=huiishan99&theme=whatsapp-dark2&card_width=830)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=williamalvin125&theme=whatsapp-dark2&card_width=830)](https://git.io/streak-stats)
 
 <a href="https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only">
   <img height=200 src="https://github-readme-stats.vercel.app/api?username=williamalvin125&show_icons=true&theme=gotham#gh-dark-mode-only" />
